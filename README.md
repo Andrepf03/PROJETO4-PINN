@@ -12,7 +12,7 @@ A pergunta é: impor as leis físicas melhora a extrapolação e a estimação d
 Python 3.10 ou mais recente, com:
 
 ```bash
-pip install numpy scipy matplotlib torch
+pip install -r requirements.txt
 ```
 
 Versões usadas: numpy 2.5, scipy 1.18, matplotlib 3.11, torch 2.15.
