@@ -15,7 +15,7 @@ Python 3.10 ou mais recente, com:
 pip install numpy scipy matplotlib torch
 ```
 
-Versões usadas: numpy 2.5, scipy 1.18, matplotlib 3.11, torch 2.15 (corre só em CPU, não precisa de GPU).
+Versões usadas: numpy 2.5, scipy 1.18, matplotlib 3.11, torch 2.15.
 
 ## Como correr
 
@@ -115,8 +115,4 @@ Com dados densos e limpos, ou com buracos curtos (regime `gap`), os modelos clá
 funcionam bem e são muito mais rápidos. Um peso de física demasiado alto (λ ≥ 10) faz a
 PINN ignorar os dados e piora muito os resultados.
 
-## Referência
 
-M. Raissi, P. Perdikaris, G. E. Karniadakis (2019). *Physics-informed neural networks: A deep
-learning framework for solving forward and inverse problems involving nonlinear partial
-differential equations.* Journal of Computational Physics, 378, 686–707.
