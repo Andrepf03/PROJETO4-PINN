@@ -1,0 +1,17 @@
+regime,modelo,k_estimado,rmse_total_m,rmse_dentro_m,rmse_fora_m,alcance_m,altura_max_m,tempo_voo_s
+dense_clean,Polinomial (grau 3),nan,0.1734,0.1734,nan,75.7246,30.0449,4.9215
+dense_clean,Spline,nan,0.0001,0.0001,nan,75.3691,29.9283,4.9146
+dense_clean,Rede só-dados,nan,0.1417,0.1417,nan,75.6542,29.8452,4.9357
+dense_clean,PINN,0.0103,0.0682,0.0682,nan,75.2202,29.9118,4.9147
+sparse_noisy,Polinomial (grau 3),nan,1.4054,1.4054,nan,74.8284,30.0745,4.9054
+sparse_noisy,Spline,nan,1.4054,1.4054,nan,74.8284,30.0745,4.9054
+sparse_noisy,Rede só-dados,nan,1.9930,1.9930,nan,73.8893,29.2008,4.8502
+sparse_noisy,PINN,0.0096,1.0398,1.0398,nan,74.4999,30.4123,4.9370
+early_window,Polinomial (grau 3),nan,42.5288,0.4601,54.9032,nan,133.5893,nan
+early_window,Spline,nan,56.9247,0.4796,73.4884,83.4968,28.8883,3.3798
+early_window,Rede só-dados,nan,11.7912,0.4438,15.2180,nan,32.8428,nan
+early_window,PINN,0.0121,1.6296,0.3418,2.0852,71.8039,29.3935,4.8648
+gap,Polinomial (grau 3),nan,0.5581,0.6179,0.4538,77.4138,30.0644,4.9202
+gap,Spline,nan,0.5581,0.6179,0.4538,77.4138,30.0644,4.9202
+gap,Rede só-dados,nan,0.9162,0.6675,1.1959,77.2312,29.0901,4.9135
+gap,PINN,0.0101,0.4362,0.4258,0.4514,75.8740,29.8054,4.9039

@@ -1,0 +1,5 @@
+regime,modelo,residuo_rms_m_s2,residuo_max_m_s2
+sparse_noisy,Rede só-dados,7.8792,22.9329
+sparse_noisy,PINN,0.4763,3.6421
+early_window,Rede só-dados,7.9720,10.9788
+early_window,PINN,1.4302,6.4977

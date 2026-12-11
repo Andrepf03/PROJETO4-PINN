@@ -1,0 +1,14 @@
+regime,modelo,rmse_total_m,rmse_dentro_m,rmse_fora_m,alcance_m,altura_max_m,tempo_voo_s
+verdadeiro,-,0,0,0,75.37,29.93,4.91
+dense_clean,Polinomial (grau 3),0.17,0.17,nan,75.72,30.04,4.92
+dense_clean,Spline,0.00,0.00,nan,75.37,29.93,4.91
+dense_clean,Rede só-dados,0.14,0.14,nan,75.65,29.85,4.94
+sparse_noisy,Polinomial (grau 3),1.41,1.41,nan,74.83,30.07,4.91
+sparse_noisy,Spline,1.41,1.41,nan,74.83,30.07,4.91
+sparse_noisy,Rede só-dados,1.99,1.99,nan,73.89,29.20,4.85
+early_window,Polinomial (grau 3),42.53,0.46,54.90,nan,133.59,nan
+early_window,Spline,56.92,0.48,73.49,83.50,28.89,3.38
+early_window,Rede só-dados,11.79,0.44,15.22,nan,32.84,nan
+gap,Polinomial (grau 3),0.56,0.62,0.45,77.41,30.06,4.92
+gap,Spline,0.56,0.62,0.45,77.41,30.06,4.92
+gap,Rede só-dados,0.92,0.67,1.20,77.23,29.09,4.91

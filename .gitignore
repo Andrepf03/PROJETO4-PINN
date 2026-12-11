@@ -1,0 +1,11 @@
+# ambiente virtual e cache do Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ficheiros do sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.ipynb_checkpoints/

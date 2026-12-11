@@ -1,0 +1,5 @@
+regime,k_verdadeiro,erro_k_pinn_pct,erro_k_poly_pct,k_pinn,k_poly,rmse_dentro_m,rmse_fora_m,alcance_m,altura_max_m,tempo_voo_s,nn_rmse_fora_m,nn_alcance_m
+dense_clean,0.01,2.9,-14.1,0.0103,0.0086,0.07,nan,75.22,29.91,4.91,nan,75.65
+sparse_noisy,0.01,-3.8,-21.5,0.0096,0.0079,1.04,nan,74.50,30.41,4.94,nan,73.89
+early_window,0.01,21.0,-1.9,0.0121,0.0098,0.34,2.09,71.80,29.39,4.86,15.22,nan
+gap,0.01,0.7,-14.0,0.0101,0.0086,0.43,0.45,75.87,29.81,4.90,1.20,77.23

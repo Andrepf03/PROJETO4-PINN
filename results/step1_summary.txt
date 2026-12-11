@@ -1,0 +1,12 @@
+Parâmetros verdadeiros:
+  g = 9.81 m/s^2, k = c/m = 0.01 1/m, v0 = 40.0 m/s, ângulo = 50.0 graus, seed = 42
+Métricas da trajetória verdadeira:
+  alcance_m = 75.37
+  altura_max_m = 29.93
+  tempo_voo_s = 4.91
+  (sem arrasto o alcance seria 160.62 m)
+Regimes:
+  dense_clean: 100 pontos, ruído 0.0 m, t observado em [0.00, 4.91] s
+  sparse_noisy: 15 pontos, ruído 2.0 m, t observado em [0.00, 4.91] s
+  early_window: 15 pontos, ruído 0.5 m, t observado em [0.00, 1.97] s
+  gap: 15 pontos, ruído 1.0 m, t observado em [0.00, 4.91] s

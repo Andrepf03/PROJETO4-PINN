@@ -1,0 +1,9 @@
+regime,modelo,rmse_total_m,rmse_dentro_m,rmse_fora_m,alcance_m,altura_max_m,tempo_voo_s
+dense_clean,Rede só-dados,0.14,0.14,nan,75.65,29.85,4.94
+dense_clean,PINN,0.02,0.02,nan,75.35,29.93,4.91
+sparse_noisy,Rede só-dados,1.99,1.99,nan,73.89,29.20,4.85
+sparse_noisy,PINN,1.04,1.04,nan,74.32,30.43,4.94
+early_window,Rede só-dados,11.79,0.44,15.22,nan,32.84,nan
+early_window,PINN,0.27,0.28,0.27,75.12,29.81,4.90
+gap,Rede só-dados,0.92,0.67,1.20,77.23,29.09,4.91
+gap,PINN,0.43,0.42,0.43,75.91,29.81,4.90
